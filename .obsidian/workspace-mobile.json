@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Voice/voice-logs.md",
+                "file": "voice-logs.md",
                 "mode": "source",
                 "source": false
               },
@@ -190,10 +190,11 @@
   },
   "active": "4125ec8ba8fc9eb2",
   "lastOpenFiles": [
+    "Untitled",
     "video-editing",
     "programing",
     "culinary/Sauces.md",
-    "Voice/voice-logs.md",
+    "voice-logs.md",
     "Voice",
     "culinary/Breakfast"
   ]
