@@ -1,0 +1,1 @@
+- you can use truth or false as a way to do math! ( 3 + (age > 18) = 4)
