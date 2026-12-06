@@ -5,4 +5,4 @@
 - mess with the recipe when you're ready >:] experiment!
 - your soul is in the food you make >:] no 2 chefs can make the same taste even if all of their ingredients and tools were the exact same things
 - be certain of the uncertainty. There many factors in pkay so if things dont go your way dont be dissapointed :3
-- 
+- dont try to master everything. Have a 
