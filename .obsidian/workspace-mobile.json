@@ -62,9 +62,23 @@
               "icon": "lucide-file",
               "title": "general culinary"
             }
+          },
+          {
+            "id": "1d018e6f6fa1eb9e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cleaning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cleaning"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -216,10 +230,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "709e2a9f5b3941d9",
+  "active": "1d018e6f6fa1eb9e",
   "lastOpenFiles": [
-    "culinary/Sauces.md",
     "general culinary.md",
+    "cleaning.md",
+    "culinary/Sauces.md",
     "programing/Coding.md",
     "voice/voice-logs.md",
     "voice",
