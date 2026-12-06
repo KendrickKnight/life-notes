@@ -7,4 +7,6 @@
 - be certain of the uncertainty. There many factors in pkay so if things dont go your way dont be dissapointed :3
 - dont try to master everything. Become known for a few dishes and drinks and thats enough
 - dont try to be different. You already ate :)
-- take your time, learn the fundamentals and practice them. With patience 
+- take your time, learn the fundamentals and practice them. Be patient
+- take joy in the mundane :3 in peeling the carrot.
+- 
