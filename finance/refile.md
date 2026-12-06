@@ -1,0 +1,4 @@
+- [ ] Learn about investing
+- [ ] Learn about loan laws
+- [ ] Learn about taxes and income laws
+- [ ] Learn about insurances

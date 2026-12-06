@@ -4,10 +4,7 @@
 - Pay off high interest loans asap.
 - your time is an invaluable resource and your ultimate goal is to be able to fully own it. But till then, learn to budget, and manage it.
 
-- [ ] Learn about investing
-- [ ] Learn about loan laws
-- [ ] Learn about taxes and income laws
-- [ ] Learn about insurances
+- [ ] 
 - [ ] 
 
 ## Types
