@@ -4,8 +4,6 @@
 - Pay off high interest loans asap.
 - your time is an invaluable resource and your ultimate goal is to be able to fully own it. But till then, learn to budget, and manage it.
 
-- [ ] 
-- [ ] 
 
 ## Types
 
