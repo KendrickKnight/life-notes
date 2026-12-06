@@ -83,7 +83,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "budgeting.md",
+                "file": "finance/budgeting.md",
                 "mode": "source",
                 "source": false
               },
@@ -244,10 +244,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "b3b52adad97d6c16",
+  "active": "4125ec8ba8fc9eb2",
   "lastOpenFiles": [
     "maintainance/cleaning.md",
-    "budgeting.md",
+    "finance/budgeting.md",
     "culinary/general culinary.md",
     "culinary/Sauces.md",
     "programing/Coding.md",
