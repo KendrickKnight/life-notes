@@ -1,0 +1,1 @@
+- to split a string to its characters you use the split() mthod or this fuckin thing [ ...var_name]
