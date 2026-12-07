@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "js ts.md",
+                "file": "finance/budgeting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "js ts"
+              "title": "budgeting"
             }
           }
         ],
@@ -260,10 +260,10 @@
   },
   "active": "1f22ebc2a8829dc9",
   "lastOpenFiles": [
-    "culinary/general culinary.md",
-    "js ts.md",
-    "finance/budgeting.md",
     "finance/refile.md",
+    "programing/js ts.md",
+    "culinary/general culinary.md",
+    "finance/budgeting.md",
     "maintainance/cleaning.md",
     "culinary/Sauces.md",
     "programing/Coding.md",
