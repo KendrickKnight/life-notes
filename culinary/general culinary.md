@@ -10,4 +10,5 @@
 - take your time, learn the fundamentals and practice them. Be patient
 - take joy in the mundane :3 in peeling the carrot.
 - make sure yourbcooking space is well lit. Knifes and heat are no joke
-- one good quality knife
+- one good quality knife beats many lower quality knifes.
+- 
