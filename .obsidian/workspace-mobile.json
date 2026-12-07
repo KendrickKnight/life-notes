@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "finance/budgeting.md",
+                "file": "culinary/general culinary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "budgeting"
+              "title": "general culinary"
             }
           }
         ],
@@ -246,8 +246,8 @@
   },
   "active": "b3b52adad97d6c16",
   "lastOpenFiles": [
-    "finance/refile.md",
     "finance/budgeting.md",
+    "finance/refile.md",
     "maintainance/cleaning.md",
     "culinary/general culinary.md",
     "culinary/Sauces.md",
