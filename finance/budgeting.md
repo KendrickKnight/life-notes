@@ -3,6 +3,7 @@
 - write things down! Whatever you pay, write it down on a ledger ans categorize it
 - Pay off high interest loans asap.
 - your time is an invaluable resource and your ultimate goal is to be able to fully own it. But till then, learn to budget, and manage it.
+- insurance should be your no.1 priority! Learn about them and choose wisely
 
 
 ## Types
