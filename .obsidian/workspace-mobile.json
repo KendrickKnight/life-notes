@@ -104,9 +104,19 @@
               "icon": "lucide-file",
               "title": "cleaning"
             }
+          },
+          {
+            "id": "7f81fb296f2af801",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -258,13 +268,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "1f22ebc2a8829dc9",
+  "active": "7f81fb296f2af801",
   "lastOpenFiles": [
+    "maintainance/cleaning.md",
     "finance/budgeting.md",
     "finance/refile.md",
     "programing/js ts.md",
     "culinary/general culinary.md",
-    "maintainance/cleaning.md",
     "culinary/Sauces.md",
     "programing/Coding.md",
     "voice/voice-logs.md",
