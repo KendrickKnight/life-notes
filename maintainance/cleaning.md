@@ -7,4 +7,5 @@
 
 
 ## Molds
-- Use white vinegar to shits
+- Use white vinegar to kill the molds from the root
+- use bleahc for whiteni g (however its not recommended to use bleach anymore cuz of its toxicity )
