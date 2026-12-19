@@ -4,4 +4,7 @@
 	- top of with water
 	- shake till mixed
 - Do a weekly maintenance cleaning, and a monthly deep clean
-- 
+
+
+## Molds
+- Use white vinegar to shits
