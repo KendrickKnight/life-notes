@@ -4,7 +4,8 @@ Must haves:
 - [ ] 6 inch utility knife
 
 ### General
-- Knife sharpness is 
+- Knife sharpness is measured in hrc
+- the higher the 
 
 ### Material :
 - carbon steel: 
