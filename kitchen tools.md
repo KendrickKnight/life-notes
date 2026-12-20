@@ -3,9 +3,10 @@ Must haves:
 - [ ] 8-10 inch chefs knife
 - [ ] 6 inch utility knife
 
+### General
+- Knife sharpness is 
 
-
-Material :
+### Material :
 - carbon steel: 
 	- learning curve
 	- needs better care
