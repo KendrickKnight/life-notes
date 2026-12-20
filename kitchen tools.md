@@ -3,6 +3,8 @@ Must haves:
 - [ ] 8-10 inch chefs knife
 - [ ] 6 inch utility knife
 
+
+
 Material :
 - carbon steel: 
 	- learning curve
@@ -10,3 +12,4 @@ Material :
 	- needs more sharpening
 - stainless steel:
 	- good all rounder
+
