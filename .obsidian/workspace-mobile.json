@@ -109,10 +109,14 @@
             "id": "7f81fb296f2af801",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "culinary/general culinary.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "general culinary"
             }
           }
         ],
