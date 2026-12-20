@@ -5,7 +5,8 @@ Must haves:
 
 ### General
 - Knife sharpness is measured in hrc
-- the higher the 
+- the higher the hrc, the harder the knife
+- harder knife, takes longer to dull
 
 ### Material :
 - carbon steel: 
